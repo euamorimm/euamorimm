@@ -1,18 +1,14 @@
 <img src="https://raw.githubusercontent.com/MicaelliMedeiros/micaellimedeiros/master/image/computer-illustration.png" alt="ilustração de um computador" width="400" align="right">
 
 <h3 align="left">
-Rafael da Silva Amorim</b>
+Rafael Amorim</b>
 </h3>
 <p align="left">
-Engenheiro de Software - Júnior | Dados | IA
+Engenheiro de Software Júnior | Dados | IA & ML
 </p>
 
 <p align="left">
-<strong> CEO: Polyroots - escola de idiomas (on-line)</strong>
-</p>
-
-<p align="left">
-  Entre em contato comigo! 
+<strong>x</strong>
 </p>
 
 <p align="left">
